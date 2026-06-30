@@ -107,8 +107,6 @@ Kubernetes
 * ✅ Kind Cluster
 * ✅ MetalLB
 
-I would organize them exactly like they're organized in real Kubernetes environments rather than alphabetically.
-
 ---
 
 # 1. Compute (Workload Objects)
