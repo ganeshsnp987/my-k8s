@@ -1,4 +1,76 @@
 ##k8S Notes:
+# ⭐ One-Line Interview Memory Map
+
+```text
+Kubernetes
+│
+├── Compute
+│   ├── Pod
+│   ├── ReplicaSet
+│   ├── Deployment
+│   ├── StatefulSet
+│   ├── DaemonSet
+│   ├── Job
+│   └── CronJob
+│
+├── Networking
+│   ├── Service
+│   ├── Headless Service
+│   ├── Ingress
+│   ├── Endpoints
+│   └── Network Policy
+│
+├── Storage
+│   ├── Volume
+│   ├── PV
+│   ├── PVC
+│   └── StorageClass
+│
+├── Security
+│   ├── ServiceAccount
+│   ├── Role
+│   ├── RoleBinding
+│   ├── ClusterRole
+│   ├── ClusterRoleBinding
+│   └── SecurityContext
+│
+├── Scheduling
+│   ├── NodeSelector
+│   ├── NodeAffinity
+│   ├── PodAffinity
+│   ├── Taints
+│   └── Tolerations
+│
+├── Resources
+│   ├── Requests
+│   ├── Limits
+│   ├── ResourceQuota
+│   ├── LimitRange
+│   └── HPA
+│
+├── Configuration
+│   ├── ConfigMap
+│   └── Secret
+│
+├── Health
+│   ├── Liveness
+│   ├── Readiness
+│   └── Startup Probe
+│
+├── Metadata
+│   ├── Labels
+│   ├── Selectors
+│   └── Annotations
+│
+└── Cluster
+    ├── API Server
+    ├── Scheduler
+    ├── Controller Manager
+    ├── Kubelet
+    ├── Kube Proxy
+    ├── etcd
+    └── Container Runtime
+```
 
 * ✅ Pods
 * ✅ ReplicaSet
@@ -434,79 +506,5 @@ Examples:
 
 ---
 
-# ⭐ One-Line Interview Memory Map
-
-```text
-Kubernetes
-│
-├── Compute
-│   ├── Pod
-│   ├── ReplicaSet
-│   ├── Deployment
-│   ├── StatefulSet
-│   ├── DaemonSet
-│   ├── Job
-│   └── CronJob
-│
-├── Networking
-│   ├── Service
-│   ├── Headless Service
-│   ├── Ingress
-│   ├── Endpoints
-│   └── Network Policy
-│
-├── Storage
-│   ├── Volume
-│   ├── PV
-│   ├── PVC
-│   └── StorageClass
-│
-├── Security
-│   ├── ServiceAccount
-│   ├── Role
-│   ├── RoleBinding
-│   ├── ClusterRole
-│   ├── ClusterRoleBinding
-│   └── SecurityContext
-│
-├── Scheduling
-│   ├── NodeSelector
-│   ├── NodeAffinity
-│   ├── PodAffinity
-│   ├── Taints
-│   └── Tolerations
-│
-├── Resources
-│   ├── Requests
-│   ├── Limits
-│   ├── ResourceQuota
-│   ├── LimitRange
-│   └── HPA
-│
-├── Configuration
-│   ├── ConfigMap
-│   └── Secret
-│
-├── Health
-│   ├── Liveness
-│   ├── Readiness
-│   └── Startup Probe
-│
-├── Metadata
-│   ├── Labels
-│   ├── Selectors
-│   └── Annotations
-│
-└── Cluster
-    ├── API Server
-    ├── Scheduler
-    ├── Controller Manager
-    ├── Kubelet
-    ├── Kube Proxy
-    ├── etcd
-    └── Container Runtime
-```
 
 
-
-Based on your progress, I can tailor it specifically to the topics you've already mastered, so it becomes a concise revision guide rather than a generic Kubernetes book. I think it would be much more valuable than scattered notes because it would match your learning journey exactly.
